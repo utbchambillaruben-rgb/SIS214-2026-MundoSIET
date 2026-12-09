@@ -1,0 +1,131 @@
+// Datos semilla de demostración - Importadora Mundo SIET (Sucursal Ballivián)
+// Nota: Precios y existencias son ilustrativos para la sustentación académica SIS-214.
+
+export const USUARIOS_SEED = [
+  {
+    idUsuario: 1,
+    nombreCompleto: 'Encargada de Sucursal Ballivián',
+    rol: 'ENCARGADA',
+    pinDemo: '1234',
+  },
+  {
+    idUsuario: 2,
+    nombreCompleto: 'Administrador de Operaciones',
+    rol: 'ADMIN',
+    pinDemo: 'ADMIN2026',
+  },
+];
+
+export const UBICACIONES_SEED = [
+  { idUbicacion: 1, codigoEstante: 'E-01', numeroGaveta: 'G-02', sectorAlmacen: 'Baterías Apple' },
+  { idUbicacion: 2, codigoEstante: 'E-01', numeroGaveta: 'G-04', sectorAlmacen: 'Baterías Samsung' },
+  { idUbicacion: 3, codigoEstante: 'E-01', numeroGaveta: 'G-10', sectorAlmacen: 'Flex de Carga' },
+  { idUbicacion: 4, codigoEstante: 'E-01', numeroGaveta: 'G-11', sectorAlmacen: 'Placas de Carga' },
+  { idUbicacion: 5, codigoEstante: 'E-02', numeroGaveta: 'G-07', sectorAlmacen: 'Pantallas Apple INCELL' },
+  { idUbicacion: 6, codigoEstante: 'E-02', numeroGaveta: 'G-08', sectorAlmacen: 'Pantallas Apple OLED' },
+  { idUbicacion: 7, codigoEstante: 'E-03', numeroGaveta: 'G-05', sectorAlmacen: 'Pantallas Samsung Gama Baja' },
+  { idUbicacion: 8, codigoEstante: 'E-03', numeroGaveta: 'G-12', sectorAlmacen: 'Pantallas Samsung AMOLED' },
+  { idUbicacion: 9, codigoEstante: 'E-03', numeroGaveta: 'G-13', sectorAlmacen: 'Pantallas Samsung INCELL' },
+  { idUbicacion: 10, codigoEstante: 'E-04', numeroGaveta: 'G-03', sectorAlmacen: 'Pantallas Xiaomi AMOLED' },
+  { idUbicacion: 11, codigoEstante: 'E-04', numeroGaveta: 'G-09', sectorAlmacen: 'Pantallas Motorola' },
+  { idUbicacion: 12, codigoEstante: 'E-04', numeroGaveta: 'G-14', sectorAlmacen: 'Tapas y Chasis' },
+];
+
+export const REPUESTOS_SEED = [
+  {
+    sku: 'PANT-A52-OLED',
+    descripcionExacta: 'Pantalla AMOLED Samsung Galaxy A52 (original)',
+    categoria: 'Pantallas',
+    precioAfiliado: 420.0,
+    stockActual: 3,
+    ubicacionId: 8,
+  },
+  {
+    sku: 'PANT-A52-INC',
+    descripcionExacta: 'Pantalla INCELL Samsung Galaxy A52 (alternativa)',
+    categoria: 'Pantallas',
+    precioAfiliado: 190.0,
+    stockActual: 5,
+    ubicacionId: 9,
+  },
+  {
+    sku: 'PANT-A12-INC',
+    descripcionExacta: 'Pantalla INCELL Samsung Galaxy A12',
+    categoria: 'Pantallas',
+    precioAfiliado: 130.0,
+    stockActual: 8,
+    ubicacionId: 7,
+  },
+  {
+    sku: 'PANT-IP11-INC',
+    descripcionExacta: 'Pantalla INCELL iPhone 11 (alternativa)',
+    categoria: 'Pantallas',
+    precioAfiliado: 210.0,
+    stockActual: 4,
+    ubicacionId: 5,
+  },
+  {
+    sku: 'PANT-IP11-OLED',
+    descripcionExacta: 'Pantalla OLED iPhone 11 (original)',
+    categoria: 'Pantallas',
+    precioAfiliado: 560.0,
+    stockActual: 0,
+    ubicacionId: 6,
+  },
+  {
+    sku: 'PANT-RN10-AMO',
+    descripcionExacta: 'Pantalla AMOLED Xiaomi Redmi Note 10',
+    categoria: 'Pantallas',
+    precioAfiliado: 290.0,
+    stockActual: 2,
+    ubicacionId: 10,
+  },
+  {
+    sku: 'PANT-MG32-INC',
+    descripcionExacta: 'Pantalla INCELL Motorola Moto G32',
+    categoria: 'Pantallas',
+    precioAfiliado: 160.0,
+    stockActual: 6,
+    ubicacionId: 11,
+  },
+  {
+    sku: 'BAT-IP11',
+    descripcionExacta: 'Batería iPhone 11 (3110 mAh)',
+    categoria: 'Baterías',
+    precioAfiliado: 95.0,
+    stockActual: 10,
+    ubicacionId: 1,
+  },
+  {
+    sku: 'BAT-A52',
+    descripcionExacta: 'Batería Samsung Galaxy A52 (4500 mAh)',
+    categoria: 'Baterías',
+    precioAfiliado: 85.0,
+    stockActual: 0,
+    ubicacionId: 2,
+  },
+  {
+    sku: 'FLEX-A32-CARGA',
+    descripcionExacta: 'Flex de carga Samsung Galaxy A32',
+    categoria: 'Flex y Placas',
+    precioAfiliado: 35.0,
+    stockActual: 12,
+    ubicacionId: 3,
+  },
+  {
+    sku: 'PLACA-RN10-CARGA',
+    descripcionExacta: 'Placa de carga Xiaomi Redmi Note 10',
+    categoria: 'Flex y Placas',
+    precioAfiliado: 40.0,
+    stockActual: 7,
+    ubicacionId: 4,
+  },
+  {
+    sku: 'TAPA-A52-NEG',
+    descripcionExacta: 'Tapa trasera Samsung Galaxy A52 (negra)',
+    categoria: 'Tapas y Chasis',
+    precioAfiliado: 45.0,
+    stockActual: 9,
+    ubicacionId: 12,
+  },
+];
